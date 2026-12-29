@@ -1,9 +1,19 @@
 # Changelog
 
+## [0.4.0](https://github.com/leandrocp/mdex_katex/compare/v0.3.0...v0.4.0) (2026-12-29)
+
 ### Breaking Changes
 
 - Require Elixir 1.16
 - mdex 0.16 needs a parser. To migrate, add `{:mdex_native, "~> 0.5"}` or `{:mdex_pure, "~> 0.1"}` to your deps.
+
+### Features
+
+- **Breaking:** Require Elixir 1.16 in [\#51](https://github.com/leandrocp/mdex_katex/pull/51)
+
+### Other Changes
+
+- Adopt GitHub Actions workflow dependency lockfile in [\#41](https://github.com/leandrocp/mdex_katex/pull/41)
 
 ## [0.3.0](https://github.com/leandrocp/mdex_katex/compare/v0.2.1...v0.3.0) (2026-10-01)
 
