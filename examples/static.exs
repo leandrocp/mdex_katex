@@ -1,5 +1,6 @@
 Mix.install([
-  {:mdex_katex, path: ".."}
+  {:mdex_katex, path: ".."},
+  {:mdex_native, "~> 0.5"}
 ])
 
 markdown = """

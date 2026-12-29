@@ -8,7 +8,7 @@ defmodule MDExKatex.MixProject do
     [
       app: :mdex_katex,
       version: @version,
-      elixir: "~> 1.14",
+      elixir: "~> 1.16",
       start_permanent: Mix.env() == :prod,
       package: package(),
       docs: docs(),
@@ -68,6 +68,7 @@ defmodule MDExKatex.MixProject do
   defp deps do
     [
       mdex_dep(),
+      {:mdex_native, "~> 0.5", only: [:dev, :test]},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:ex_doc, ">= 0.0.0", only: :docs},
       {:makeup_elixir, "~> 1.0", only: :docs}

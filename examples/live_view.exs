@@ -1,6 +1,7 @@
 Mix.install([
   {:phoenix_playground, "~> 0.1"},
-  {:mdex_katex, path: ".."}
+  {:mdex_katex, path: ".."},
+  {:mdex_native, "~> 0.5"}
 ])
 
 defmodule DemoLayout do
